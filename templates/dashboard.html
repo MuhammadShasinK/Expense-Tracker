@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -9,9 +8,7 @@
     <div class="header">
         <div>
             <h1>My Expense Dashboard</h1>
-            <p class="welcome">
-                Welcome {{ request.user.username }}
-            </p>
+            <p class="welcome">Welcome {{ request.user.username }}</p>
         </div>
         <div>
             <a href="{% url 'add_expense' %}">Add New Expense</a>
